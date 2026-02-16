@@ -1,0 +1,15 @@
+logLevel: info
+
+# allow OBS to publish streams via RTMP
+rtmp: yes
+rtmpAddress: :1935
+
+# enable HLS playback for browsers
+hls: yes
+hlsAddress: :8888
+
+# allow any stream path for now (we secure later)
+paths:
+  all:
+    publishUser: ""
+    publishPass: ""

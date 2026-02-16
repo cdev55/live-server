@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  mediamtx:
+    image: bluenviron/mediamtx:latest
+    container_name: mediamtx
+    restart: unless-stopped
+    ports:
+      - "1935:1935"  # RTMP
+      - "8888:8888"  # HLS + dashboard
+      - "8889:8889"  # WebRTC (future)
+    volumes:
+      - ./mediamtx.yml:/mediamtx.yml
